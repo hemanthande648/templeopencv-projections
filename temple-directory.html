@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temple Directory - AI Heritage Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-temple-hindu"></i>
+                <span>AI Heritage Solutions</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="ai-applications.html" class="nav-link">AI Applications</a></li>
+                <li><a href="opencv-projects.html" class="nav-link">OpenCV Projects</a></li>
+                <li><a href="temple-directory.html" class="nav-link active">Temple Directory</a></li>
+                <li><a href="live-monitoring.html" class="nav-link">Live Monitoring</a></li>
+                <li><a href="news-updates.html" class="nav-link">News & Updates</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="simulator.html" class="nav-link">Crowd Simulator</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Temple Directory of India</h1>
+            <p>Comprehensive database of major temples across India with detailed information and visitor statistics</p>
+        </div>
+    </section>
+
+    <!-- Search and Filters -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-filters">
+                <div class="search-bar">
+                    <input type="text" id="temple-search" placeholder="Search temples by name, state, or city...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Temples</button>
+                    <button class="filter-btn" data-filter="north">North India</button>
+                    <button class="filter-btn" data-filter="south">South India</button>
+                    <button class="filter-btn" data-filter="east">East India</button>
+                    <button class="filter-btn" data-filter="west">West India</button>
+                    <button class="filter-btn" data-filter="unesco">UNESCO Sites</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Temple Grid -->
+    <section class="temple-directory-section">
+        <div class="container">
+            <div class="temple-grid" id="temple-grid">
+                <!-- Temple cards will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Temple Statistics -->
+    <section class="temple-stats-section bg-light">
+        <div class="container">
+            <h2 class="section-title">Temple Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-temple-hindu"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>50+</h3>
+                        <p>Major Temples Managed</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>2M+</h3>
+                        <p>Daily Visitors</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>15</h3>
+                        <p>UNESCO Heritage Sites</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>100%</h3>
+                        <p>Safety Record</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Temples -->
+    <section class="featured-temples">
+        <div class="container">
+            <h2 class="section-title">Featured Temples</h2>
+            <div class="featured-grid">
+                <div class="featured-temple-card">
+                    <div class="temple-image">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Tirumala_Venkateswara_Temple%2C_Tirupati.jpg/800px-Tirumala_Venkateswara_Temple%2C_Tirupati.jpg" alt="Tirumala Temple">
+                        <div class="temple-badge">Most Visited</div>
+                    </div>
+                    <div class="temple-info">
+                        <h3>Tirumala Venkateswara Temple</h3>
+                        <p class="location">Tirupati, Andhra Pradesh</p>
+                        <p class="description">One of the most visited temples in the world, attracting over 50,000 devotees daily. Known for its magnificent architecture and spiritual significance.</p>
+                        <div class="temple-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Daily Visitors</span>
+                                <span class="metric-value">50,000+</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">AI Implementation</span>
+                                <span class="metric-value">Active</span>
+                            </div>
+                        </div>
+                        <a href="https://www.tirumala.org" target="_blank" class="temple-link">Visit Official Website</a>
+                    </div>
+                </div>
+
+                <div class="featured-temple-card">
+                    <div class="temple-image">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Golden_Temple_Amritsar_India.jpg/800px-Golden_Temple_Amritsar_India.jpg" alt="Golden Temple">
+                        <div class="temple-badge">UNESCO Site</div>
+                    </div>
+                    <div class="temple-info">
+                        <h3>Golden Temple (Harmandir Sahib)</h3>
+                        <p class="location">Amritsar, Punjab</p>
+                        <p class="description">The holiest Gurdwara of Sikhism, known for its beautiful golden architecture and the sacred Sarovar (pool).</p>
+                        <div class="temple-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Daily Visitors</span>
+                                <span class="metric-value">100,000+</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">AI Implementation</span>
+                                <span class="metric-value">Active</span>
+                            </div>
+                        </div>
+                        <a href="https://www.goldentempleamritsar.org" target="_blank" class="temple-link">Visit Official Website</a>
+                    </div>
+                </div>
+
+                <div class="featured-temple-card">
+                    <div class="temple-image">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Kashi_Vishwanath_Temple%2C_Varanasi.jpg/800px-Kashi_Vishwanath_Temple%2C_Varanasi.jpg" alt="Kashi Vishwanath Temple">
+                        <div class="temple-badge">Jyotirlinga</div>
+                    </div>
+                    <div class="temple-info">
+                        <h3>Kashi Vishwanath Temple</h3>
+                        <p class="location">Varanasi, Uttar Pradesh</p>
+                        <p class="description">One of the most famous Shiva temples, located on the banks of the Ganges. One of the twelve Jyotirlinga shrines.</p>
+                        <div class="temple-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Daily Visitors</span>
+                                <span class="metric-value">25,000+</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">AI Implementation</span>
+                                <span class="metric-value">Active</span>
+                            </div>
+                        </div>
+                        <a href="https://www.shrikashivishwanath.org" target="_blank" class="temple-link">Visit Official Website</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Regional Distribution -->
+    <section class="regional-section">
+        <div class="container">
+            <h2 class="section-title">Temples by Region</h2>
+            <div class="regional-grid">
+                <div class="region-card">
+                    <div class="region-header">
+                        <i class="fas fa-mountain"></i>
+                        <h3>North India</h3>
+                    </div>
+                    <div class="region-temples">
+                        <div class="temple-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Golden_Temple_Amritsar_India.jpg/200px-Golden_Temple_Amritsar_India.jpg" alt="Golden Temple">
+                            <div class="temple-details">
+                                <h4>Golden Temple</h4>
+                                <p>Amritsar, Punjab</p>
+                            </div>
+                        </div>
+                        <div class="temple-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Kashi_Vishwanath_Temple%2C_Varanasi.jpg/200px-Kashi_Vishwanath_Temple%2C_Varanasi.jpg" alt="Kashi Vishwanath">
+                            <div class="temple-details">
+                                <h4>Kashi Vishwanath</h4>
+                                <p>Varanasi, UP</p>
+                            </div>
+                        </div>
+                        <div class="temple-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Vaishno_Devi_Temple.jpg/200px-Vaishno_Devi_Temple.jpg" alt="Vaishno Devi">
+                            <div class="temple-details">
+                                <h4>Vaishno Devi</h4>
+                                <p>Katra, J&K</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="region-card">
+                    <div class="region-header">
+                        <i class="fas fa-sun"></i>
+                        <h3>South India</h3>
+                    </div>
+                    <div class="region-temples">
+                        <div class="temple-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Tirumala_Venkateswara_Temple%2C_Tirupati.jpg/200px-Tirumala_Venkateswara_Temple%2C_Tirupati.jpg" alt="Tirumala">
+                            <div class="temple-details">
+                                <h4>Tirumala Temple</h4>
+                                <p>Tirupati, AP</p>
+                            </div>
+                        </div>
+                        <div class="temple-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Meenakshi_Temple_Madurai.jpg/200px-Meenakshi_Temple_Madurai.jpg" alt="Meenakshi Temple">
+                            <div class="temple-details">
+                                <h4>Meenakshi Temple</h4>
+                                <p>Madurai, TN</p>
+                            </div>
+                        </div>
+                        <div class="temple-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Sabarimala_Temple.jpg/200px-Sabarimala_Temple.jpg" alt="Sabarimala">
+                            <div class="temple-details">
+                                <h4>Sabarimala</h4>
+                                <p>Pathanamthitta, KL</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="region-card">
+                    <div class="region-header">
+                        <i class="fas fa-water"></i>
+                        <h3>East India</h3>
+                    </div>
+                    <div class="region-temples">
+                        <div class="temple-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Jagannath_Temple_Puri.jpg/200px-Jagannath_Temple_Puri.jpg" alt="Jagannath Temple">
+                            <div class="temple-details">
+                                <h4>Jagannath Temple</h4>
+                                <p>Puri, Odisha</p>
+                            </div>
+                        </div>
+                        <div class="temple-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Konark_Sun_Temple.jpg/200px-Konark_Sun_Temple.jpg" alt="Konark Temple">
+                            <div class="temple-details">
+                                <h4>Konark Sun Temple</h4>
+                                <p>Konark, Odisha</p>
+                            </div>
+                        </div>
+                        <div class="temple-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Mahabodhi_Temple_Bodh_Gaya.jpg/200px-Mahabodhi_Temple_Bodh_Gaya.jpg" alt="Mahabodhi Temple">
+                            <div class="temple-details">
+                                <h4>Mahabodhi Temple</h4>
+                                <p>Bodh Gaya, Bihar</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="region-card">
+                    <div class="region-header">
+                        <i class="fas fa-desert"></i>
+                        <h3>West India</h3>
+                    </div>
+                    <div class="region-temples">
+                        <div class="temple-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Somnath_Temple_Gujarat.jpg/200px-Somnath_Temple_Gujarat.jpg" alt="Somnath Temple">
+                            <div class="temple-details">
+                                <h4>Somnath Temple</h4>
+                                <p>Somnath, Gujarat</p>
+                            </div>
+                        </div>
+                        <div class="temple-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Dwarkadhish_Temple.jpg/200px-Dwarkadhish_Temple.jpg" alt="Dwarkadhish Temple">
+                            <div class="temple-details">
+                                <h4>Dwarkadhish Temple</h4>
+                                <p>Dwarka, Gujarat</p>
+                            </div>
+                        </div>
+                        <div class="temple-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Khajuraho_Temples.jpg/200px-Khajuraho_Temples.jpg" alt="Khajuraho Temples">
+                            <div class="temple-details">
+                                <h4>Khajuraho Temples</h4>
+                                <p>Khajuraho, MP</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AI Heritage Solutions</h3>
+                    <p>Transforming heritage site management through artificial intelligence and computer vision.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="ai-applications.html">Crowd Management</a></li>
+                        <li><a href="opencv-projects.html">Security Monitoring</a></li>
+                        <li><a href="live-monitoring.html">Predictive Analytics</a></li>
+                        <li><a href="contact.html">Custom AI Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="temple-directory.html">Temple Directory</a></li>
+                        <li><a href="news-updates.html">News & Updates</a></li>
+                        <li><a href="testimonials.html">Case Studies</a></li>
+                        <li><a href="simulator.html">Crowd Simulator</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Heritage Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+

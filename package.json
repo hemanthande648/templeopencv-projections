@@ -1,0 +1,40 @@
+{
+  "name": "ai-heritage-solutions",
+  "version": "1.0.0",
+  "description": "AI consulting website for temple and heritage site crowd management",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "live-server --port=3000",
+    "build": "echo 'No build process required for static site'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "ai",
+    "heritage",
+    "temple",
+    "crowd-management",
+    "opencv",
+    "computer-vision",
+    "india",
+    "tourism"
+  ],
+  "author": "AI Heritage Solutions",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aiheritage/website.git"
+  },
+  "homepage": "https://aiheritage.com",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
+
+
+
+
